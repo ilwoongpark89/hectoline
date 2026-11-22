@@ -40,5 +40,21 @@
    "shape product, pass at 0.5": 0.0
   },
   "tries": 1
+ },
+ {
+  "method": "no method",
+  "model": "claude-fable-5-2",
+  "django__django-16263": {
+   "resolved": true,
+   "FAIL_TO_PASS passed of 3": 3,
+   "PASS_TO_PASS passed of 100": 100,
+   "note": "the session died at a usage limit after 112 minutes, its patch was graded"
+  },
+  "freecad-impeller": {
+   "reward": 0,
+   "shape product, pass at 0.5": 0.0,
+   "note": "limit 12600 s"
+  },
+  "tries": 1
  }
 ]

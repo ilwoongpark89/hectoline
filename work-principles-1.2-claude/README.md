@@ -31,6 +31,7 @@ One try for each cell. The grade is the grader's own: `swebench` 5.0.2 for SWE-b
 | method | model | django__django-16263 | freecad-impeller |
 |---|---|---|---|
 | none | claude-opus-5-5 | 0, target tests 2 of 3 | 0, shape score 0.1176 |
+| none | claude-fable-5-2 | **1**, target tests 3 of 3, old tests 100 of 100 | 0, shape score 0.0000 |
 | 1.2-claude | claude-opus-5-5 | 0, target tests 2 of 3 | 0, shape score 0.0000 |
 | 1.2-claude | claude-fable-5-2 | **1**, target tests 3 of 3, old tests 100 of 100 | 0, shape score 0.0783 |
 
@@ -39,7 +40,8 @@ The shape score is the product of the grader for the two files. The grader passe
 Read the one passed cell with these facts.
 
 - It is one try. It gives no rate.
-- No valid try of `claude-fable-5-2` with no method stands beside it. So the record does not split the share of the method from the share of the model.
+- `claude-fable-5-2` passed the same task with no method too. So the pass is no gain of the method. The plain session ran 112 minutes, then died at a usage limit: its patch was graded. The try under the method ran 488 minutes.
+- On freecad-impeller the plain `claude-fable-5-2` try ran with a limit of 12600 seconds, the tries under the method with 28800.
 - The method did not mark that answer «reviewed»: each of three reviews before «done» named a break. The session ended at its limit of eight hours.
 - The third target test asks for one SELECT. The Django project later corrected that expectation, as `benchmark/swe-verified/design.md` of this repository records. By the corrected test class of the project the answer passes 3 of 4.
 - No cell reads «done» while its grade is 0. Under the earlier version 1.1-claude one such cell did.

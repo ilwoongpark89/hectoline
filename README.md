@@ -61,7 +61,7 @@ A fourth run took the three pilot tasks that the agent without the method had no
 
 The folder `work-principles-1.2-claude/` holds a second line of the method, built from zero by one Claude session. A keeper program alone writes the history and the results. The author works behind a kernel wall. A review gives «reviewed». A run of the outside reference gives «confirmed». Its own README has the quick start.
 
-One try ran for each cell on two tasks. On django__django-16263 of SWE-bench Verified, `claude-fable-5-2` under 1.2-claude passed the hidden tests: 3 of 3 target tests, 100 of 100 old tests. `claude-opus-5-5` passed 2 of 3 with the method and with no method. On freecad-impeller of Terminal-Bench no cell passed. No valid try of `claude-fable-5-2` with no method stands beside the passed cell. The folder README lists each limit of this record.
+One try ran for each cell on two tasks. On django__django-16263 of SWE-bench Verified, `claude-fable-5-2` under 1.2-claude passed the hidden tests: 3 of 3 target tests, 100 of 100 old tests. `claude-opus-5-5` passed 2 of 3 with the method and with no method. On freecad-impeller of Terminal-Bench no cell passed. `claude-fable-5-2` passed that task with no method too, so the pass is no gain of the method. The folder README lists each limit of this record.
 
 ## Why
 
